@@ -67,7 +67,7 @@ class BuffetApi
             $response = (new ApiResponse())->setError(Error::SettingsError);
         }
 
-        if ($response == null || get_class($response) != "Buffet\Types\ApiResponse") {
+        if (!$response instanceof ApiResponse) {
             $response = new ApiResponse();
             $response->setError(Error::InvalidDataType);
         }

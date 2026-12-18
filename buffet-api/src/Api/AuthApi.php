@@ -1,6 +1,6 @@
 <?php
 
-declare (strict_types = 1);
+declare(strict_types=1);
 
 namespace Buffet\Api;
 
@@ -88,7 +88,6 @@ class AuthApi
             $email = $assoc['email'];
             $class = $assoc['class'];
             $tel = $assoc['tel'];
-
         } else {
             return $response->setError(Error::NonexistentUser);
         }
