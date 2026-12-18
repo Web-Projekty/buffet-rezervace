@@ -187,7 +187,7 @@ class OrderApi
                     $stausOptions = OrderStatus::cases();
                     foreach ($stausOptions as $option) {
                         if ($value === $option->value) {
-                            $order->$key = $value;
+                            $order->setAttribute("status", $value);
                             continue 3;
                         }
                     }
