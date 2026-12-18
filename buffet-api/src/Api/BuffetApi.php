@@ -67,11 +67,6 @@ class BuffetApi
             $response = (new ApiResponse())->setError(Error::SettingsError);
         }
 
-        if (!$response instanceof ApiResponse) {
-            $response = new ApiResponse();
-            $response->setError(Error::InvalidDataType);
-        }
-
         $JsonOut = (string) $response;
 
         $html->getBody()->write((string) $JsonOut);
